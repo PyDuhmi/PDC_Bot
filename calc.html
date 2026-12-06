@@ -67,7 +67,7 @@
   </div>
 
   <div class="card">
-    <h3>📋 البنود المختارة <small id="count">0 / 8</small></h3>
+    <h3>📋 البنود المختارة <small id="count">0 / 14</small></h3>
     <div id="items"><div class="empty">ابحث عن بند وأضفه من فوق</div></div>
   </div>
 
@@ -100,8 +100,8 @@ function b64json(s){
 const q = new URLSearchParams(location.search);
 let D = null; try { if (q.get("d")) D = b64json(q.get("d")); } catch(e){}
 const DEMO = !D;
-if (DEMO) D = {row:0, ref:"مثال", cont:"—", cons:"—", region:"—", task:"—", sap:"", max:8, pdc:0.12};
-const MAX = D.max || 8, PDC = D.pdc || 0.12;
+if (DEMO) D = {row:0, ref:"مثال", cont:"—", cons:"—", region:"—", task:"—", sap:"", max:14, pdc:0.12};
+const MAX = D.max || 14, PDC = D.pdc || 0.12;
 
 $("info").innerHTML = [["الرقم المرجعي",D.ref],["المنطقة",D.region],["المقاول",D.cont],["الاستشاري",D.cons],["رقم المهمة",D.task||"—"],["رقم الساب",D.sap||"—"]]
   .map(([k,v])=>`<div><span>${k}:</span> <b>${esc(v)}</b></div>`).join("");
